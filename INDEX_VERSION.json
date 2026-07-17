@@ -1,0 +1,11 @@
+{
+  "index_id": "729602e12b57",
+  "commit_sha": null,
+  "published": "2026-07-17T08:38:02.812Z",
+  "docs": 5014,
+  "shard_count": 4096,
+  "unigram_shard_count": 4096,
+  "files": 8190,
+  "bytes": 285875648,
+  "note": "Fetch this from main, read commit_sha, then fetch manifest.json/docs.txt/shards pinned to that commit. docIds are reassigned on every corpus walk: a manifest paired with a docs.txt from a different publish resolves every hit to the wrong document, silently. commit_sha null = unpinned (pre-ritual); consumers should treat that as best-effort."
+}
